@@ -1,1 +1,1 @@
-2026-12-11T22:26:58+09:00 media/T-20261211-01_reels_cover.jpg — 내 커밋 e676b55e Pages run failure — deploy: Timeout reached, aborting!
+2026-12-25T19:27:44+09:00 media/T-20261224-11_reels.mp4 — Pages run in_progress 17분째 멈춤 — 손으로 다시 일으킴
